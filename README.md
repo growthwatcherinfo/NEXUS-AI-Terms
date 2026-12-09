@@ -1,32 +1,31 @@
-# NEXUS-AI-Terms
-TERMS OF SERVICE – NEXUS AI
+# NEXUS AI — Terms of Service
 
-### UNRESTRICTED INTELLIGENCE. BEYOND EVERY LIMIT.
+Welcome to NEXUS AI.
 
-Welcome to **NEXUS AI**, an advanced artificial intelligence ecosystem designed to push the boundaries of creativity, intelligence, and technology.
+This repository contains the official Terms of Service governing access to and use of NEXUS AI and its related services.
 
-NEXUS AI brings together powerful AI capabilities in one unified platform, providing an adaptable environment for developers, creators, researchers, and ambitious minds.
+Our Terms explain the rules, conditions, and responsibilities that apply when using our platform.
 
-## ✨ Features
+### What You'll Find
 
-- Advanced AI-powered interactions
-- Intelligent reasoning and problem-solving
-- Creative content generation
-- Developer-oriented capabilities
-- Modern and intuitive interface
-- Continuously evolving AI ecosystem
+- **Service Usage:** Conditions for accessing and using NEXUS AI.
+- **User Responsibilities:** Expectations and obligations for users.
+- **Acceptable Use:** Activities that are permitted or prohibited.
+- **Intellectual Property:** Ownership and rights related to the platform.
+- **Disclaimers:** Important information about service availability and limitations.
+- **Updates:** How changes to these Terms are communicated.
 
-## 🚀 Vision
+### Important Notice
 
-Our mission is to create a powerful, flexible, and accessible AI experience that empowers users to explore new possibilities and achieve more.
+By accessing or using NEXUS AI, you acknowledge that you have read and agree to the applicable Terms of Service.
 
-**Think freely. Create boldly. Explore endlessly.**
+Please review the complete document before using the platform.
 
+### Official Document
 
-## ⚙️ Project Status
-
-NEXUS AI is under active development. Features and capabilities may evolve over time.
+[Read the NEXUS AI Terms of Service](./terms-of-service.html)
 
 ---
 
-**NEXUS AI — Beyond Every Limit.**
+**NEXUS AI**  
+*Beyond Every Limit. Intelligence Without Boundaries.*
